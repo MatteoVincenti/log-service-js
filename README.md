@@ -1,4 +1,11 @@
-# Logging Library
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/logo.svg">
+    <img src="art/logo-light.svg" alt="LogService" width="300">
+  </picture>
+</p>
+
+# LogService
 
 This library provides a flexible logging system, allowing the use of different logging strategies and providers. It's designed to enable easy integration and customization of logging behavior in web applications.
 
