@@ -1,5 +1,6 @@
 {
     "private": true,
+    "license": "MIT",
     "devDependencies": {
         "esbuild": "0.28.1",
         "http-server": "^14.1.1",
