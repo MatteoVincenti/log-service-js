@@ -1,0 +1,74 @@
+name: Bug report
+description: A message is lost, late, repeated or sent to the wrong place.
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: The commit of the library that you use.
+      placeholder: c473bbf
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      description: The name and the version.
+      placeholder: Firefox 148
+    validations:
+      required: true
+  - type: dropdown
+    id: strategy
+    attributes:
+      label: Strategy
+      options:
+        - LogNow
+        - CollectLogsAndFlushAfterATimeout
+        - CollectLogsAndFlushAfterVisibilityChangeEvent
+        - My own
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Provider
+      options:
+        - ConsoleLog
+        - HtmlElementLog
+        - JsonLog
+        - My own
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Code that shows the problem
+      description: The smallest example that another person can run.
+      render: typescript
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the existing issues.
+          required: true
+        - label: This is not a vulnerability. Those are reported in private.
+          required: true
+        - label: The text holds no passwords, tokens or private addresses.
+          required: true
