@@ -1,0 +1,20 @@
+version: 2
+updates:
+  # The packages build the bundle and run the demo. The library itself has no dependencies.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    # A new release waits 14 days before its pull request. Security updates do not wait.
+    cooldown:
+      default-days: 14
+    open-pull-requests-limit: 1
+    groups:
+      packages:
+        patterns: ["*"]
+      packages-security:
+        applies-to: security-updates
+        patterns: ["*"]
+    commit-message:
+      prefix: build
+      include: scope
