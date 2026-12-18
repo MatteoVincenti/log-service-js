@@ -109,4 +109,4 @@ You can also register global event listener.
 
 ## Contributing
 
-Contributions to this library are welcome. Please follow the standard pull request process for your contributions.
+Contributions to this library are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to propose and check a change, and [SECURITY.md](SECURITY.md) how to report a vulnerability in private.
