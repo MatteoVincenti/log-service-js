@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>LogService mark</title>
+  <path fill="#fd95ca" fill-rule="evenodd" d="M0 0L48 0L48 16L0 16ZM0 48L48 48L48 64L0 64Z"/>
+  <path fill="#ccfc5c" fill-rule="evenodd" d="M16 24L64 24L64 40L16 40Z"/>
+</svg>
