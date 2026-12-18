@@ -9,6 +9,13 @@
 
 This library provides a flexible logging system, allowing the use of different logging strategies and providers. It's designed to enable easy integration and customization of logging behavior in web applications.
 
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/how-it-works.png">
+    <img src="art/how-it-works.gif" alt="service.error() goes to a strategy that decides when the message leaves (now, after a timeout, on page hide) and to a provider that decides where it goes (console, page element, POST /logs)." width="830">
+  </picture>
+</p>
+
 ## Features
 
 - **Pluggable Logging Strategies:** Choose from different strategies like immediate logging, logging after a timeout, or logging when certain events occur.
